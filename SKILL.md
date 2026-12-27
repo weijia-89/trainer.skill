@@ -64,6 +64,10 @@ Map the lay of the land before implementation. Plans revise with evidence.
 
 **ChatPRD Opus 4.6 plan gate (significant work):** Refactors, rewrites, >5-file patches, or canon→template implementation → **export implementation plan to ChatPRD Opus 4.6 first**. Cursor implements only after operator saves `implementation_plan_*_ingest.md`. Spec: `~/Projects/trainer.skill/references/chatprd-opus-implementation-plan-gate.md`. Waive: `waive-chatprd-plan` (coached override).
 
+## No-conflict-by-default iron law
+
+Multi-branch, multi-PR, or parallel-agent work plans merge compatibility before code and proves it before push or merge. In a detached temporary worktree from current `origin/main`, simulate merging every open PR branch in all orders and both stack flows; never use the main checkout or an operator-owned worktree. When two branches conflict only on a shared append-only file (ledger, changelog, lockfile), stack the dependent branch on its parent, keep every distinct line, retarget the dependent PR base, re-verify the full local gate on the stacked tip, and name the merge order in both PR bodies. Independent PRs stay on `main`. Before dispatch, give parallel workers disjoint file ownership; shared files get one owner or one combined commit. GitHub `MERGEABLE` is pairwise against `main`, not PR-vs-PR. Full procedure: `~/Projects/trainer.skill/references/trainer-no-conflict-by-default.md`.
+
 ## Integrations stance (MCP / plugins)
 
 When a task involves external tools (PostHog, Linear, Supabase, Playwright MCP, tldraw):
@@ -188,5 +192,6 @@ All `references/*` paths below use canonical prefix `~/Projects/trainer.skill/re
 | Repo operations, security, branch protection | `README.md`, `SECURITY.md` |
 | **LLM-generated code correctness gate** | `~/Projects/trainer.skill/specialists/form-check/references/llm_code_correctness_gate.md` |
 | **CI/CD failure diagnosis and fixing** | `~/Projects/trainer.skill/specialists/spotter/SKILL.md` |
+| **No-conflict-by-default (multi-branch merge planning)** | `~/Projects/trainer.skill/references/trainer-no-conflict-by-default.md` |
 
 Verify sync: `scripts/verify_trainer_sync.sh` (Invariant 12 code-review loop routing · Invariant 13 codereview anti-theater · Invariant 14 R-6 user-facing docs · Invariant 15 scenario self-pass · Invariant 16 committed-run reproducibility). Code review PRs: `scripts/trainer_pr_review_post.sh` + `scripts/verify_trainer_codereview.sh` + `scripts/trainer_pr_r6_validate.py`.

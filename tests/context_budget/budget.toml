@@ -11,7 +11,8 @@ max_section_est_tokens = 900
 # Updated at v0.17.0: spec-loop route clause added to the Activity router (operator-approved).
 # Updated at v1.0.0: logbook route clause and specialist table row added.
 # Updated 2026-11-08: root SKILL.md token diet (perf/root-skill-token-diet); snapshot tracks measured values.
-current_lines = 192
-current_est_tokens = 4468
+# Updated 2026-12-26: added no-conflict-by-default iron law section.
+current_lines = 197
+current_est_tokens = 4736
 target_lines = 180
 target_est_tokens = 4500

@@ -31,6 +31,8 @@ When reversibility cost exceeds the three-facts gate (push, force-push, branch d
 
 **Stakes.** Required for vibe-careful or vibe-dangerous irreversible actions. Vibe-safe reversible actions: three-facts only.
 
+**No-conflict pre-push/pre-merge check.** Any push, PR open, or merge while other PRs are open also requires the trainer no-conflict-by-default simulation: map overlaps with open branches, test every merge order in a detached temporary worktree, and stack shared-file conflicts. See `~/Projects/trainer.skill/references/trainer-no-conflict-by-default.md`.
+
 **Worked example.** Buds 2026-05-19/20 orch cleanup: 14 holes caught pre-action via enumeration plus single-shot checks.
 
 ## Coaching when plan-first violated
